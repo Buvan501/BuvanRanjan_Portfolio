@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Buvan Ranjan P | Backend Developer</title>
+  <meta name="description"
+    content="Portfolio of Buvan Ranjan P — Backend Developer, Python Engineer and DevOps Enthusiast." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ===== Loading Screen ===== -->
+  <div class="loader" id="loader">
+    <div class="loader-logo">BR<span>.</span></div>
+    <div class="loader-bar">
+      <div class="loader-bar-fill"></div>
+    </div>
+  </div>
+
+  <!-- ===== Cursor ===== -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- ===== Scroll Progress ===== -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- ===== Particle Canvas ===== -->
+  <canvas id="particleCanvas" class="particle-canvas"></canvas>
+
+  <!-- ===== Navbar ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">BR<span>.</span></a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active" data-link>Home</a></li>
+        <li><a href="#about" class="nav-link" data-link>About</a></li>
+        <li><a href="#skills" class="nav-link" data-link>Skills</a></li>
+        <li><a href="#experience" class="nav-link" data-link>Experience</a></li>
+        <li><a href="#projects" class="nav-link" data-link>Projects</a></li>
+        <li><a href="#achievements" class="nav-link" data-link>Achievements</a></li>
+        <li><a href="#contact" class="nav-link" data-link>Contact</a></li>
+      </ul>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== Mobile Menu ===== -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#home" data-link>Home</a></li>
+      <li><a href="#about" data-link>About</a></li>
+      <li><a href="#skills" data-link>Skills</a></li>
+      <li><a href="#experience" data-link>Experience</a></li>
+      <li><a href="#projects" data-link>Projects</a></li>
+      <li><a href="#achievements" data-link>Achievements</a></li>
+      <li><a href="#certifications" data-link>Certifications</a></li>
+      <li><a href="#contact" data-link>Contact</a></li>
+    </ul>
+  </div>
+
+  <main>
+
+    <!-- ===== HERO ===== -->
+    <section id="home" class="hero">
+      <div class="hero-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+      </div>
+
+      <div class="hero-content" id="heroContent">
+        <p class="hero-greeting reveal">Hello, I'm</p>
+        <h1 class="hero-name reveal">Buvan Ranjan P</h1>
+        <div class="hero-typing reveal">
+          <span id="typedText"></span><span class="typing-cursor">|</span>
+        </div>
+        <p class="hero-desc reveal">
+          Crafting reliable backend systems, clean APIs, and cloud-ready software —
+          one commit at a time.
+        </p>
+
+        <div class="hero-buttons reveal">
+          <a href="https://drive.google.com/uc?export=download&id=1x0ed9Rw6GtodWLg7Tzzto201d4Zfc1fH"
+            class="btn btn-primary ripple" id="resumeBtn">
+            <span>Download Resume</span>
+          </a>
+          <a href="#contact" class="btn btn-outline ripple" data-link>
+            <span>Contact Me</span>
+          </a>
+        </div>
+
+        <div class="hero-socials reveal">
+          <a href="https://github.com/buvan501" target="_blank" rel="noopener" aria-label="GitHub" class="social-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M12 .5C5.7.5.7 5.6.7 12c0 5.1 3.3 9.4 7.9 11 .6.1.8-.3.8-.6v-2.2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.2-1.7-1.2-1.7-1-.7.1-.7.1-.7 1.1.1 1.7 1.1 1.7 1.1 1 1.7 2.6 1.2 3.2.9.1-.7.4-1.2.7-1.5-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.1-3.1-.1-.3-.5-1.5.1-3.1 0 0 .9-.3 3 1.1a10.5 10.5 0 0 1 5.5 0c2.1-1.4 3-1.1 3-1.1.6 1.6.2 2.8.1 3.1.7.8 1.1 1.8 1.1 3.1 0 4.4-2.7 5.4-5.3 5.7.4.3.8 1 .8 2.1v3.1c0 .3.2.7.8.6 4.6-1.6 7.9-5.9 7.9-11C23.3 5.6 18.3.5 12 .5Z" />
+            </svg>
+          </a>
+          <a href="https://linkedin.com/in/buvanranjan" target="_blank" rel="noopener" aria-label="LinkedIn"
+            class="social-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M6.94 5a2 2 0 1 1-4 0 2 2 0 0 1 4 0ZM3.2 8.75h3.5V21H3.2V8.75Zm6.3 0H13v1.68h.05c.46-.87 1.6-1.8 3.3-1.8 3.53 0 4.18 2.32 4.18 5.34V21h-3.5v-5.4c0-1.29-.02-2.94-1.8-2.94-1.8 0-2.08 1.4-2.08 2.85V21h-3.5V8.75Z" />
+            </svg>
+          </a>
+          <a href="mailto:buvan0590@gmail.com" aria-label="Email" class="social-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M2 5.5A1.5 1.5 0 0 1 3.5 4h17A1.5 1.5 0 0 1 22 5.5v13A1.5 1.5 0 0 1 20.5 20h-17A1.5 1.5 0 0 1 2 18.5v-13Zm2.2.5 7.8 6.1L19.8 6H4.2Zm15.8 1.8-7.5 5.9a1 1 0 0 1-1 0L4 7.8V18h16V7.8Z" />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-indicator" data-link aria-label="Scroll down">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section id="about" class="section about">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Get to know me</p>
+        <h2 class="section-title">About Me</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-image reveal">
+          <div class="about-image-frame">
+            <div class="about-image-placeholder">BR</div>
+          </div>
+        </div>
+
+        <div class="about-text reveal">
+          <p>
+            I'm a recent Computer Science Engineering graduate passionate about
+            backend development, REST APIs, cloud technologies, DevOps, and
+            scalable software solutions. Through internships and academic
+            projects I've built hands-on experience with
+            <strong>Python</strong>, <strong>Java</strong>,
+            <strong>Spring Boot</strong>, <strong>Flask</strong>,
+            <strong>Docker</strong>, <strong>SQL</strong>, and
+            <strong>Azure</strong>.
+          </p>
+          <p>
+            I love turning complex problems into clean, maintainable systems —
+            and I'm always exploring the next tool in the cloud-native and AI
+            landscape.
+          </p>
+
+          <div class="about-stats">
+            <div class="stat-box">
+              <span class="stat-number" data-count="2">0</span>
+              <span class="stat-label">Internships</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-number" data-count="3">0</span>
+              <span class="stat-label">Projects</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-number" data-count="3">0</span>
+              <span class="stat-label">Certifications</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-number" data-count="8" data-decimal="0.22">0</span>
+              <span class="stat-label">CGPA</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section id="skills" class="section skills">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">What I work with</p>
+        <h2 class="section-title">Skills</h2>
+      </div>
+
+      <div class="skills-grid">
+
+        <div class="skill-card reveal">
+          <div class="skill-card-icon">💻</div>
+          <h3>Programming</h3>
+          <div class="skill-bar-item">
+            <div class="skill-bar-top"><span>Python</span><span>90%</span></div>
+            <div class="skill-bar">
+              <div class="skill-bar-fill" data-width="90"></div>
+            </div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-top"><span>Java</span><span>85%</span></div>
+            <div class="skill-bar">
+              <div class="skill-bar-fill" data-width="85"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="skill-card-icon">⚙️</div>
+          <h3>Backend</h3>
+          <div class="skill-bar-item">
+            <div class="skill-bar-top"><span>Spring Boot</span><span>85%</span></div>
+            <div class="skill-bar">
+              <div class="skill-bar-fill" data-width="85"></div>
+            </div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-top"><span>Flask</span><span>88%</span></div>
+            <div class="skill-bar">
+              <div class="skill-bar-fill" data-width="88"></div>
+            </div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-top"><span>REST APIs</span><span>90%</span></div>
+            <div class="skill-bar">
+              <div class="skill-bar-fill" data-width="90"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="skill-card-icon">🎨</div>
+          <h3>Frontend</h3>
+          <div class="skill-bar-item">
+            <div class="skill-bar-top"><span>HTML</span><span>90%</span></div>
+            <div class="skill-bar">
+              <div class="skill-bar-fill" data-width="90"></div>
+            </div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-top"><span>CSS</span><span>85%</span></div>
+            <div class="skill-bar">
+              <div class="skill-bar-fill" data-width="85"></div>
+            </div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-top"><span>JavaScript</span><span>80%</span></div>
+            <div class="skill-bar">
+              <div class="skill-bar-fill" data-width="80"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="skill-card-icon">🗄️</div>
+          <h3>Database</h3>
+          <div class="skill-bar-item">
+            <div class="skill-bar-top"><span>MySQL</span><span>85%</span></div>
+            <div class="skill-bar">
+              <div class="skill-bar-fill" data-width="85"></div>
+            </div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-top"><span>SQL Server</span><span>80%</span></div>
+            <div class="skill-bar">
+              <div class="skill-bar-fill" data-width="80"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="skill-card-icon">☁️</div>
+          <h3>Cloud</h3>
+          <div class="skill-bar-item">
+            <div class="skill-bar-top"><span>Azure</span><span>80%</span></div>
+            <div class="skill-bar">
+              <div class="skill-bar-fill" data-width="80"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="skill-card-icon">🔧</div>
+          <h3>DevOps</h3>
+          <div class="skill-bar-item">
+            <div class="skill-bar-top"><span>Docker</span><span>85%</span></div>
+            <div class="skill-bar">
+              <div class="skill-bar-fill" data-width="85"></div>
+            </div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-top"><span>Kubernetes</span><span>70%</span></div>
+            <div class="skill-bar">
+              <div class="skill-bar-fill" data-width="70"></div>
+            </div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-top"><span>Jenkins</span><span>70%</span></div>
+            <div class="skill-bar">
+              <div class="skill-bar-fill" data-width="70"></div>
+            </div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-top"><span>Linux</span><span>80%</span></div>
+            <div class="skill-bar">
+              <div class="skill-bar-fill" data-width="80"></div>
+            </div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-top"><span>Git &amp; GitHub</span><span>90%</span></div>
+            <div class="skill-bar">
+              <div class="skill-bar-fill" data-width="90"></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===== EXPERIENCE ===== -->
+    <section id="experience" class="section experience">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Where I've worked</p>
+        <h2 class="section-title">Experience</h2>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-line"></div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">Sep 2025 – Nov 2025</span>
+            <h3>.NET Backend Intern</h3>
+            <p class="timeline-org">Binary Clouds</p>
+            <ul class="timeline-list">
+              <li>Built a Windows Forms Application for business automation</li>
+              <li>Designed SQL Server schemas for inventory management</li>
+              <li>Generated business reports using Crystal Reports</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">Dec 2024 – Feb 2025</span>
+            <h3>Software Developer Intern</h3>
+            <p class="timeline-org">Infosys Springboard</p>
+            <ul class="timeline-list">
+              <li>Developed features in Java with Spring Boot &amp; Spring Security</li>
+              <li>Built a Hospital Management System using MVC architecture</li>
+              <li>Implemented secure authentication and role-based access</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section id="projects" class="section projects">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Things I've built</p>
+        <h2 class="section-title">Projects</h2>
+      </div>
+
+      <div class="projects-grid">
+
+        <article class="project-card reveal">
+          <div class="project-card-inner">
+            <div class="project-image">
+              <div class="project-image-placeholder">💰</div>
+            </div>
+            <div class="project-body">
+              <h3>AI Powered Personal Finance Tracker</h3>
+              <p>An app that tracks expenses, manages budgets, and delivers AI-driven financial insights.</p>
+              <div class="tech-badges">
+                <span>Flutter</span><span>Flask</span><span>Python</span><span>JWT</span>
+              </div>
+              <ul class="project-features">
+                <li>Expense Tracking</li>
+                <li>Budgeting</li>
+                <li>AI Insights</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://github.com/Buvan501/Finapp" class="btn-mini ripple" target="_blank"
+                  rel="noopener">GitHub</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-card-inner">
+            <div class="project-image">
+              <div class="project-image-placeholder">🏋️</div>
+            </div>
+            <div class="project-body">
+              <h3>Fitness Club Management System</h3>
+              <p>A role-based platform to manage members, plans, and staff for a fitness club, fully containerized.</p>
+              <div class="tech-badges">
+                <span>Flask</span><span>Python</span><span>Docker</span><span>SQLite</span>
+              </div>
+              <ul class="project-features">
+                <li>Role Based Access</li>
+                <li>Docker</li>
+                <li>CI/CD</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://github.com/Buvan501/Fitness-Club-Management" class="btn-mini ripple" target="_blank"
+                  rel="noopener">GitHub</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-card-inner">
+            <div class="project-image">
+              <div class="project-image-placeholder">📷</div>
+            </div>
+            <div class="project-body">
+              <h3>Smart Attendance System</h3>
+              <p>A computer-vision attendance system with drowsiness detection and automatic CSV logging.</p>
+              <div class="tech-badges">
+                <span>Python</span><span>OpenCV</span><span>TensorFlow</span>
+              </div>
+              <ul class="project-features">
+                <li>Face Recognition</li>
+                <li>EAR Drowsiness Detection</li>
+                <li>CSV Logs</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://github.com/Buvan501/AttendanceSystem" class="btn-mini ripple" target="_blank"
+                  rel="noopener">GitHub</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ===== ACHIEVEMENTS ===== -->
+    <section id="achievements" class="section achievements">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Recognition</p>
+        <h2 class="section-title">Achievements</h2>
+      </div>
+
+      <div class="achievements-grid">
+        <div class="achievement-card reveal">
+          <div class="achievement-icon">🏆</div>
+          <h3>2nd Place</h3>
+          <p>Hackathon</p>
+        </div>
+        <div class="achievement-card reveal">
+          <div class="achievement-icon">📄</div>
+          <h3>2nd Place</h3>
+          <p>Paper Presentation</p>
+        </div>
+        <div class="achievement-card reveal">
+          <div class="achievement-icon">🚩</div>
+          <h3>3rd Place</h3>
+          <p>CTF Competition</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CERTIFICATIONS ===== -->
+    <section id="certifications" class="section certifications">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Verified skills</p>
+        <h2 class="section-title">Certifications</h2>
+      </div>
+
+      <div class="cert-grid">
+        <div class="cert-card reveal">
+          <div class="cert-icon">☁️</div>
+          <h3>Microsoft Azure Fundamentals</h3>
+          <p>AZ-900</p>
+        </div>
+        <div class="cert-card reveal">
+          <div class="cert-icon">🐳</div>
+          <h3>Docker Foundations</h3>
+          <p>Professional Certificate</p>
+        </div>
+        <div class="cert-card reveal">
+          <div class="cert-icon">🎩</div>
+          <h3>Red Hat OpenShift</h3>
+          <p>DO180</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TIMELINE / EDUCATION ===== -->
+    <section id="education" class="section education">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">My background</p>
+        <h2 class="section-title">Education</h2>
+      </div>
+
+      <div class="edu-timeline">
+        <div class="edu-item reveal">
+          <div class="edu-dot"></div>
+          <div class="edu-content">
+            <h3>Bachelor of Engineering — Computer Science</h3>
+            <p class="edu-org">Mahendra Engineering College</p>
+            <span class="edu-cgpa">CGPA: 8.22</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section id="contact" class="section contact">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Let's talk</p>
+        <h2 class="section-title">Contact Me</h2>
+      </div>
+
+      <div class="contact-grid">
+
+        <form class="contact-form reveal" id="contactForm" novalidate>
+          <div class="form-group">
+            <input type="text" id="name" name="name" placeholder=" " autocomplete="name" />
+            <label for="name">Name</label>
+            <span class="form-error" id="nameError"></span>
+          </div>
+
+          <div class="form-group">
+            <input type="email" id="email" name="email" placeholder=" " autocomplete="email" />
+            <label for="email">Email</label>
+            <span class="form-error" id="emailError"></span>
+          </div>
+
+          <div class="form-group">
+            <input type="text" id="subject" name="subject" placeholder=" " />
+            <label for="subject">Subject</label>
+            <span class="form-error" id="subjectError"></span>
+          </div>
+
+          <div class="form-group">
+            <textarea id="message" name="message" rows="5" placeholder=" "></textarea>
+            <label for="message">Message</label>
+            <span class="form-error" id="messageError"></span>
+          </div>
+
+          <button type="submit" class="btn btn-primary ripple send-btn" id="sendBtn">
+            <span class="send-text">Send Message</span>
+            <span class="send-check">✓ Sent</span>
+          </button>
+        </form>
+
+        <div class="contact-info reveal">
+          <div class="info-item">
+            <span class="info-icon">📞</span>
+            <div>
+              <p class="info-label">Phone</p>
+              <p class="info-value">+91 90806 81063</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <span class="info-icon">✉️</span>
+            <div>
+              <p class="info-label">Email</p>
+              <p class="info-value">buvan0590@gmail.com</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <span class="info-icon">📍</span>
+            <div>
+              <p class="info-label">Location</p>
+              <p class="info-value">Karnataka, India</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <span class="info-icon">🐙</span>
+            <div>
+              <p class="info-label">GitHub</p>
+              <p class="info-value">github.com/buvanranjan</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <span class="info-icon">💼</span>
+            <div>
+              <p class="info-label">LinkedIn</p>
+              <p class="info-value">linkedin.com/in/buvanranjan</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-content">
+      <p>&copy; <span id="year"></span> Buvan Ranjan P. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ===== Back to Top ===== -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <path d="M12 19V5M5 12l7-7 7 7" />
+    </svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
