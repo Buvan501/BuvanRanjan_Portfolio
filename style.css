@@ -1160,6 +1160,16 @@ img {
   margin-bottom: 6px;
 }
 
+.cert-link {
+  color: var(--text-primary);
+  transition: var(--transition);
+}
+
+.cert-link:hover {
+  color: var(--accent-cyan);
+  text-decoration: underline;
+}
+
 .achievement-card p,
 .cert-card p {
   color: var(--text-secondary);
@@ -1173,23 +1183,39 @@ img {
   max-width: 700px;
   margin: 0 auto;
   position: relative;
-  padding-left: 8px;
+  padding-left: 0;
+}
+
+.edu-line {
+  position: absolute;
+  left: 8px;
+  top: 12px;
+  bottom: 12px;
+  width: 2px;
+  background: linear-gradient(var(--accent-blue), var(--accent-teal));
+  opacity: 0.45;
 }
 
 .edu-item {
   position: relative;
   padding-left: 44px;
+  margin-bottom: 32px;
+}
+
+.edu-item:last-child {
+  margin-bottom: 0;
 }
 
 .edu-dot {
   position: absolute;
   left: 0;
-  top: 6px;
+  top: 24px;
   width: 18px;
   height: 18px;
   border-radius: 50%;
   background: var(--gradient-main);
   box-shadow: 0 0 0 6px rgba(20, 184, 166, 0.15);
+  z-index: 2;
 }
 
 .edu-content {
